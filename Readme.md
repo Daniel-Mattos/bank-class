@@ -1,5 +1,6 @@
 # Desenvolvendo o Dio Bank
-desenvolvido por [Nathally Souza](https://github.com/nathyts)
+desenvolvido por [Daniel Almeida de Mattos]
+com os aprendizagens da DIO.me
 
 #### Projeto desenvolvido com conceitos básicos de typescript
 
